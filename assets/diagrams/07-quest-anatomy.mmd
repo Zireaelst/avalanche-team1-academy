@@ -1,0 +1,12 @@
+flowchart LR
+    START["Quest brief<br/>real repo + goal"] --> DO["Build it<br/>starter kit provided"]
+    DO --> VERIFY["Auto-verify<br/>on-chain check or test"]
+    VERIFY -->|"pass"| XP["Award XP +<br/>mint badge"]
+    VERIFY -->|"fail"| HINT["Hint + office-hours link"]
+    HINT --> DO
+    XP --> NEXT["Unlock next quest"]
+
+    classDef n fill:#1E222B,stroke:#E84142,color:#fff
+    classDef win fill:#E84142,stroke:#B4302F,color:#fff
+    class START,DO,VERIFY,HINT,NEXT n
+    class XP win

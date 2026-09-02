@@ -1,0 +1,21 @@
+flowchart TD
+    subgraph Rhythms["Recurring rhythms"]
+      R1["Weekly: Build With Me stream"]
+      R2["Weekly: Office hours x2"]
+      R3["Biweekly: Ship-it demo Fridays"]
+      R4["Monthly: Architecture review"]
+      R5["Quarterly: Season reset + hackathon"]
+    end
+    subgraph Spaces["Spaces by tier"]
+      S1["Public Discord — everyone"]
+      S2["Builder lounge — Builder+"]
+      S3["Founder circle — Core+"]
+    end
+    Rhythms --> Belonging["Identity + belonging"]
+    Spaces --> Belonging
+    Belonging --> Retention["Long-term retention"]
+
+    classDef n fill:#1E222B,stroke:#E84142,color:#fff
+    classDef win fill:#E84142,stroke:#B4302F,color:#fff
+    class R1,R2,R3,R4,R5,S1,S2,S3 n
+    class Belonging,Retention win

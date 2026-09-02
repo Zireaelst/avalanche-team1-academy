@@ -1,0 +1,10 @@
+flowchart LR
+    NEW["New builders<br/>in"] --> ACT["Activated<br/>MAVB"]
+    ACT --> FUND["Funded<br/>builders"]
+    FUND --> LEAD["Leaders /<br/>mentors"]
+    LEAD -->|"each onboards<br/>≥ 3 new"| NEW
+
+    classDef n fill:#1E222B,stroke:#E84142,color:#fff
+    classDef win fill:#E84142,stroke:#B4302F,color:#fff
+    class NEW,ACT,FUND n
+    class LEAD win

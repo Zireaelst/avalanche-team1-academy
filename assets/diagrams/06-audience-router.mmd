@@ -1,0 +1,21 @@
+flowchart TD
+    Q{"What's your background?"}
+    Q -->|"Student / new"| S["Full trunk<br/>30-day cohort"]
+    Q -->|"AI / ML"| AI["Trunk-lite →<br/>Agent Engineer"]
+    Q -->|"Solidity / EVM"| SOL["2-wk L1+ICM<br/>accelerator"]
+    Q -->|"Backend / infra"| BE["Trunk →<br/>Infra Engineer"]
+    Q -->|"Enterprise"| ENT["Guided pilot →<br/>RWA + eERC"]
+
+    S --> G{"Goal?"}
+    AI --> G
+    SOL --> G
+    BE --> G
+    G -->|"Job / bounties"| J["OSS + certification"]
+    G -->|"Build a product"| P["Hackathon → grant → Codebase"]
+    G -->|"Contribute"| C["Maintainer track"]
+    ENT --> BD["Solutions team + AvaCloud"]
+
+    classDef q fill:#E84142,stroke:#B4302F,color:#fff
+    classDef n fill:#1E222B,stroke:#E84142,color:#fff
+    class Q,G q
+    class S,AI,SOL,BE,ENT,J,P,C,BD n

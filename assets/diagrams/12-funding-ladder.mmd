@@ -1,0 +1,14 @@
+flowchart LR
+    Q["Quests + bounties<br/>$50-500<br/>instant, automated"] --> R["Retro9000<br/>retroactive grants<br/>ship first, get paid"]
+    R --> I["InfraBuidl<br/>infra-focused grants"]
+    Q --> H["Hackathon prizes<br/>$1k-25k"]
+    H --> C["Codebase incubator<br/>$50k stipend + prize pool"]
+    R --> C
+    C --> BF["Blizzard Fund / VCs<br/>seed investment"]
+    C --> IH["Innovation House<br/>deep incubation"]
+    BF --> STARTUP["Funded startup<br/>real users"]
+
+    classDef small fill:#1E222B,stroke:#E8A33D,color:#fff
+    classDef big fill:#E84142,stroke:#B4302F,color:#fff
+    class Q,R,I,H small
+    class C,BF,IH,STARTUP big

@@ -1,0 +1,16 @@
+flowchart TD
+    CUR["Maintainers curate<br/>good-first-issues<br/>weekly"] --> LAB["Label by:<br/>difficulty · skill · est. time"]
+    LAB --> BOARD["Contribution board<br/>in portal"]
+    BOARD --> CLAIM["Dev claims issue<br/>auto-assigned mentor"]
+    CLAIM --> WIP["Works with<br/>starter context + tests"]
+    WIP --> PR["Opens PR"]
+    PR --> SLA{"Reviewed within<br/>48h SLA?"}
+    SLA -->|yes| MERGE["Merge → XP →<br/>Contributor badge"]
+    SLA -->|no| ESC["Auto-escalate<br/>to DevRel"]
+    ESC --> PR
+    MERGE --> BOUNTY["Bigger bounty<br/>issue unlocked"]
+
+    classDef n fill:#1E222B,stroke:#E84142,color:#fff
+    classDef win fill:#E84142,stroke:#B4302F,color:#fff
+    class CUR,LAB,BOARD,CLAIM,WIP,PR,ESC,BOUNTY n
+    class MERGE win

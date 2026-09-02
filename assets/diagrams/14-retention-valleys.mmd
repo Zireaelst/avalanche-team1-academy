@@ -1,0 +1,15 @@
+flowchart TD
+    J["Joined + excited"] --> V1{"Valley 1:<br/>post-first-build<br/>slump (week 3-4)"}
+    V1 -->|counter| C1["Cohort peers +<br/>the ICM 'wow' +<br/>next quest unlocked"]
+    C1 --> V2{"Valley 2:<br/>post-hackathon<br/>crash (didn't win)"}
+    V2 -->|counter| C2["Retro9000 for the work<br/>+ mentor debrief +<br/>OSS re-loop"]
+    C2 --> V3{"Valley 3:<br/>the grind<br/>(months 4-9)"}
+    V3 -->|counter| C3["Funding ladder +<br/>founder circle +<br/>paid mentor role"]
+    C3 --> STAY["Long-term builder<br/>+ leader"]
+
+    classDef v fill:#E8A33D,stroke:#B4302F,color:#000
+    classDef c fill:#1E222B,stroke:#E84142,color:#fff
+    classDef win fill:#E84142,stroke:#B4302F,color:#fff
+    class V1,V2,V3 v
+    class C1,C2,C3,J c
+    class STAY win

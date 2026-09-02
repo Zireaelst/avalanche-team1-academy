@@ -1,0 +1,18 @@
+flowchart LR
+    A["1 · AWARENESS<br/>hears about<br/>Avalanche"]
+    B["2 · FIRST BUILD<br/>deploys first<br/>contract + L1"]
+    C["3 · OPEN SOURCE<br/>first merged PR<br/>to an ecosystem repo"]
+    D["4 · HACKATHON<br/>ships a project<br/>on a team"]
+    E["5 · GRANTS<br/>funded to keep<br/>building"]
+    F["6 · STARTUP<br/>incubated,<br/>real users"]
+    G["7 · ECOSYSTEM LEADER<br/>mentors, maintains,<br/>onboards others"]
+
+    A --> B --> C --> D --> E --> F --> G
+    G -. "onboards" .-> A
+    C -. "some skip to" .-> D
+    D -. "not funded?<br/>re-loop" .-> C
+
+    classDef s fill:#1E222B,stroke:#E84142,color:#fff
+    classDef win fill:#E84142,stroke:#B4302F,color:#fff
+    class A,B,C,D,E s
+    class F,G win

@@ -1,0 +1,10 @@
+flowchart LR
+    T1["🥉 Initiate<br/>0-300 XP<br/>first builds"] --> T2["🥈 Contributor<br/>300-800 XP<br/>merged PRs"]
+    T2 --> T3["🥇 Builder<br/>800-2000 XP<br/>hackathon + project"]
+    T3 --> T4["💎 Core<br/>2000-5000 XP<br/>funded / maintainer"]
+    T4 --> T5["🏔️ Ecosystem Leader<br/>5000+ XP<br/>mentors + speaks"]
+
+    classDef t fill:#1E222B,stroke:#E84142,color:#fff
+    classDef top fill:#E84142,stroke:#B4302F,color:#fff
+    class T1,T2,T3 t
+    class T4,T5 top

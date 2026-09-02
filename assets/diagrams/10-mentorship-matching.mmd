@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph Supply
+      M1["Past hackathon winners"]
+      M2["Funded founders"]
+      M3["Core contributors"]
+    end
+    subgraph Matching
+      MM["Skill + timezone +<br/>goal matching"]
+    end
+    subgraph Demand
+      D1["Contributor-tier<br/>builders"]
+      D2["Hackathon teams"]
+      D3["Grant applicants"]
+    end
+    M1 --> MM
+    M2 --> MM
+    M3 --> MM
+    MM --> D1
+    MM --> D2
+    MM --> D3
+    D1 -. "becomes mentor<br/>at Core tier" .-> M1
+
+    classDef n fill:#1E222B,stroke:#E84142,color:#fff
+    class M1,M2,M3,MM,D1,D2,D3 n

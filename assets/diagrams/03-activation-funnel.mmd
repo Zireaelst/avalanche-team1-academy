@@ -1,0 +1,15 @@
+flowchart TD
+    V["Portal visitors / Discord joins<br/>100%"] --> Q["Ran quickstart<br/>40%"]
+    Q --> FB["First contract deployed<br/>25%"]
+    FB --> L1["Launched an L1 + ICM msg<br/>12%"]
+    L1 --> PR["First merged PR<br/>7%"]
+    PR --> HK["Hackathon submission<br/>4%"]
+    HK --> GR["Grant / incubator<br/>1.5%"]
+    GR --> LD["Ecosystem leader<br/>0.4%"]
+
+    classDef top fill:#262B36,stroke:#E84142,color:#fff
+    classDef mid fill:#1E222B,stroke:#E8A33D,color:#fff
+    classDef bot fill:#E84142,stroke:#B4302F,color:#fff
+    class V,Q top
+    class FB,L1,PR mid
+    class HK,GR,LD bot
