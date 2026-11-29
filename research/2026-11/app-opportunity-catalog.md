@@ -1,4 +1,4 @@
-[← Opportunity research](README.md) · [← Avalanche Opportunity Memo v2](avalanche-opportunity-memo-v2.md)
+[← Kasım 2026 araştırmaları](README.md) · [← Avalanche Opportunity Memo v2](avalanche-opportunity-memo-v2.md)
 
 # Avalanche App Opportunity Catalog
 
