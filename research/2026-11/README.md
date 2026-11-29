@@ -12,3 +12,4 @@ Aylık araştırma arşivi. [Academy’nin Temmuz 2026 araştırması](../../04-
 | [ChatGPT bağımsız araştırması](independent-opportunity-research.md) | Aynı brief'e ikinci bağımsız yanıt (sıkıştırılmış arşiv). |
 | [Dungeon Odds ve genişletilmiş fikirler](dungeon-odds-and-expanded-ideas.md) | Kendi başarısını tahmin etmeye dayanan roguelike ve 16 ek aday. |
 | [Çapraz inceleme ve ortak karar](cross-review-and-decision.md) | İki raporun çelişkileri, repo örtüşmeleri, ortak finalistler ve karar. |
+| [Fikir kataloğu](idea-catalog.md) | Tüm kaynaklardaki 96 fikir ve diğer ekosistemlerden portlar; kategori, durum ve Avalanche uyumu. |
