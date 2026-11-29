@@ -16,7 +16,14 @@ Evidence is graded throughout: 🟢 **verified** · 🟡 **informed assumption**
 
 ---
 
-## Contents
+## November 2026 update
+
+- [Avalanche Opportunity Memo v2](avalanche-opportunity-memo-v2.md) — NYSE clearing and settlement, live tokenized equity infrastructure, and the revised founder recommendation.
+- [App Opportunity Catalog](app-opportunity-catalog.md) — recent hackathon winners, product ideas by category, and the first pilot for each.
+
+The July 2026 memo and PDF below are preserved as the original research.
+
+## July 2026 contents
 
 | § | Page |
 |---|---|
@@ -38,7 +45,7 @@ Evidence is graded throughout: 🟢 **verified** · 🟡 **informed assumption**
 
 ---
 
-## The thesis, compressed
+## July 2026 thesis
 
 Avalanche's durable, hard-to-copy advantages are **(a)** *confidential + compliant* value transfer (eERC) and **(b)** *cheap sovereign L1s + native interchain messaging* (ICM/ICTT). The megatrend that most directly monetizes both is **agentic commerce**. Kite proved the *rails* demand — but **no one yet owns the confidential settlement, compliance, and agent-identity middleware layer** enterprises need to put real money through agents. That is the gap, and [§12](12-founder-recommendation.md) is the product built into it.
 
